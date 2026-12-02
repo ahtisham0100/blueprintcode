@@ -132,14 +132,14 @@ export default function HomePage() {
               </p>
             </div>
           </div>
-          {/* Medusa Heads — the ecosystem diagram (public/Medusa Heads
-              Intelligence Ecosystem.png) replaces the former product card. The
-              caption keeps the product's one-line question and summary as
-              text, so the page still says what the diagram shows. */}
+          {/* Medusa Heads — the ecosystem diagram (public/medusa-heads-ecosystem.webp)
+              replaces the former product card. The caption keeps the product's
+              one-line question and summary as text, so the page still says what
+              the diagram shows. */}
           <figure className="ecosystem reveal">
             <Image
-              src="/Medusa%20Heads%20Intelligence%20Ecosystem.png"
-              alt="Medusa Heads intelligence ecosystem. Upstream intelligence — market signals, buyer intent, competitive intelligence, strategic insights and real-time context — flows downstream to power execution across CRM, outreach, sales AI, automation, engagement, analytics and data."
+              src="/medusa-heads-ecosystem.webp"
+              alt="Medusa Heads, business opportunity hunter. Upstream intelligence — market signals, growth signals, competitive intelligence, strategic insights and verified evidence — flows downstream to power execution across CRM, outreach, pipeline, automation, engagement, analytics and data."
               width={1672}
               height={941}
               quality={90}
